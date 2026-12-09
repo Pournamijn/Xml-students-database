@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE students SYSTEM "students.dtd">
+<students xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="students.xsd">
+
+    <student id="S101">
+        <name>Ananya Nair</name>
+        <department>Computer Science</department>
+        <year>3</year>
+        <cgpa>9.12</cgpa>
+    </student>
+
+    <student id="S102">
+        <name>Rahul Menon</name>
+        <department>Electronics</department>
+        <year>2</year>
+        <cgpa>8.45</cgpa>
+    </student>
+
+    <student id="S103">
+        <name>Fathima Beevi</name>
+        <department>Computer Science</department>
+        <year>4</year>
+        <cgpa>8.90</cgpa>
+    </student>
+
+    <student id="S104">
+        <name>Arjun Pillai</name>
+        <department>Mechanical</department>
+        <year>1</year>
+        <cgpa>7.80</cgpa>
+    </student>
+
+    <student id="S105">
+        <name>Meera Krishnan</name>
+        <department>Information Technology</department>
+        <year>3</year>
+        <cgpa>8.60</cgpa>
+    </student>
+</students>
